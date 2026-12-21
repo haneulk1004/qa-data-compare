@@ -1,0 +1,1 @@
+{"description":"기획·개발 데이터 대조 QA 도구","devDependencies":{"@playwright/test":"^1.57.0"},"name":"qa-data-compare","private":true,"scripts":{"test":"playwright test"},"version":"1.0.0"}
